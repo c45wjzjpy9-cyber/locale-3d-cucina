@@ -183,7 +183,20 @@ box(200,673-D,250,673,30,230,beige);
 box(320,673-D,370,673,30,230,beige);
 box(250,673-D,320,673,30,66,beige);
 box(250,673-D,320,673,194,230,beige);
-box(250,671,320,673,66,194,bronzeGlass,false);
+/* ---------- SPECCHIO BRONZO ---------- */
+var mirM=new THREE.MeshPhongMaterial({color:0x9a6a36,specular:0xffe3b8,shininess:250,transparent:true,opacity:0.93});
+box(250,671,320,673,66,194,mirM,false);
+box(250,669,320,672.5,66,69,bronzeFrame,false);
+box(250,669,320,672.5,191,194,bronzeFrame,false);
+box(250,669,253,672.5,69,191,bronzeFrame,false);
+box(317,669,320,672.5,69,191,bronzeFrame,false);
+(function(){
+var hm=new THREE.MeshBasicMaterial({color:0xfff0d0,transparent:true,opacity:0.16,side:THREE.DoubleSide,depthWrite:false});
+var h1=new THREE.Mesh(new THREE.PlaneGeometry(9,150),hm);
+h1.position.set(272,130,-670.9);h1.rotation.z=0.45;scene.add(h1);
+var h2=new THREE.Mesh(new THREE.PlaneGeometry(3,150),hm);
+h2.position.set(287,130,-670.9);h2.rotation.z=0.45;scene.add(h2);
+})();
 var white=new THREE.MeshLambertMaterial({color:0xf6f6f4});
 var cream=new THREE.MeshLambertMaterial({color:0xefd9bd});
 var marble=new THREE.MeshLambertMaterial({color:0xe6e6e3});
