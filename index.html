@@ -156,8 +156,9 @@ winL.rotation.y=wA*Math.PI/180;
 winR.rotation.y=-wA*Math.PI/180;
 }
 applyDoors();
-var rad=new THREE.MeshLambertMaterial({color:0xf4f4f1});
+var rad=new THREE.MeshPhongMaterial({color:0x8f9398,specular:0x555555,shininess:40});
 for(var k=0;k<8;k++){box(135+k*5,663,135+k*5+5,673,10,210,rad);}
+for(var j=0;j<8;j++){box(418.5,81+j*5,428.5,81+j*5+5,10,210,rad);}
 var meterM=new THREE.MeshPhongMaterial({color:0x141615,specular:0x4a4f4c,shininess:70});
 var phoneM=new THREE.MeshPhongMaterial({color:0xf1efe9,specular:0x555555,shininess:40});
 var phoneG=new THREE.MeshLambertMaterial({color:0xb9b6ae});
